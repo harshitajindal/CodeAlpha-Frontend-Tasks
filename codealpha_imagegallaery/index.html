@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>code alpha image gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+        <header class ="header">
+            <div class="container">
+            <h1>IMAGE GALLERY</h1>
+            <p> A collection of high-quality images </p> 
+            </div> 
+        </header>
+
+          <nav class = "filter-nav">
+             <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="sports">Sports</button>
+                    <button class="filter-btn" data-filter="Cars">Cars</button>
+                    <button class="filter-btn" data-filter="tech">Tech</button>
+                    <button class="filter-btn" data-filter="animal">Animal</button>
+                </div>
+             </div>
+          </nav>  
+    
+          <main class="gallery-section">
+            <div class="container">
+              <div class="gallery-grid" id="gallery-grid">
+
+                      <div class="gallery-item" data-category="sports">
+                        <img src="images/sports.jpg" alt="Running">
+                      </div>
+
+                      <div class="gallery-item" data-category="sports">
+                       <img src="images/sports2.jpg" alt="GYM">
+                      </div>
+
+                     <div class="gallery-item" data-category="sports">
+                      <img src="images/sports3.jpg" alt="Basket Ball">
+                      </div>
+
+                     <div class="gallery-item" data-category="sports">
+                       <img src="images/sports4.jpg" alt="Tennis">
+                      </div> 
+
+                      <div class="gallery-item" data-category="sports">
+                        <img src="images/sports5.jpg" alt="Swimming">
+                     </div>
+
+                      <div class="gallery-item" data-category="sports">
+                      <img src="images/sports6.jpg" alt="football">
+                      </div>
+
+                    <div class="gallery-item" data-category="Cars">
+                      <img src="images/cars.jpg" alt="Car Image">
+                    </div>
+
+                    <div class="gallery-item" data-category="Cars">
+                      <img src="images/cars2.jpg" alt="Car Image">
+                     </div>
+
+                     <div class="gallery-item" data-category="Cars">
+                       <img src="images/cars3.jpg" alt="Car Image">
+                     </div>
+                    
+                     <div class="gallery-item" data-category="Cars">
+                      <img src="images/cars4.jpg" alt="Car Image">
+                     </div>
+
+                    <div class="gallery-item" data-category="Cars">
+                      <img src="images/cars5.jpg" alt="Car Image"> 
+                     </div>
+
+                      <div class="gallery-item" data-category="Cars">
+                        <img src="images/cars6.jpg" alt="Car Image">
+                      </div>
+
+                    <div class="gallery-item" data-category="tech">
+                      <img src="images/tech.jpg" alt="tech Image">
+                    </div>
+
+                   <div class="gallery-item" data-category="tech">
+                     <img src="images/tech2.jpg" alt="tech Image">
+                  </div>
+
+                        <div class="gallery-item" data-category="tech">
+                        <img src="images/tech3.jpg" alt="tech Image">
+                      </div>
+
+                        <div class="gallery-item" data-category="tech">
+                      <img src="images/tech4.jpg" alt="tech Image">
+                      </div>
+
+                          <div class="gallery-item" data-category="tech">
+                        <img src="images/tech5.jpg" alt="tech Image">
+                        </div>
+                        
+                      <div class="gallery-item" data-category="tech">              
+                        <img src="images/tech6.jpg" alt="tech Image">   
+                      </div>
+                
+                          
+                      <div class="gallery-item" data-category="animal">
+                          <img src="images/animal.jpg" alt="Deer">
+                      </div>
+                       
+                        <div class="gallery-item" data-category="animal">
+                         <img src="images/animal2.jpg" alt="Dolphins">
+                       </div>
+
+                        <div class="gallery-item" data-category="animal">
+                          <img src="images/animal3.jpg" alt="elephant">
+                       </div>
+
+                        <div class="gallery-item" data-category="animal">
+                          <img src="images/animal4.jpg" alt="panda">
+                       </div>
+
+                       <div class="gallery-item" data-category="animal">
+                          <img src="images/animal5.jpg" alt="Rabbit">
+                      </div>
+                        
+                      <div class="gallery-item" data-category="animal">              
+                        <img src="images/animal6.jpg" alt="monkey">   
+                      </div>
+              </div>        
+            </div>  
+          </main>
+
+          <div class="gallery-overlay" id="galleryOverlay"></div>
+          <div class="image-box" id="lightboxBox">
+              <span class="close-btn" id="closeLightbox">×</span>
+              <img src="" alt="Popup View" id="lightboxImg">
+          </div>
+                
+          <footer class="footer">
+              <div class="container">
+               <p>Crafted with ❤️ using HTML, CSS & JavaScript</p>
+             </div>
+           </footer>
+
+
+           <script src="script.js"></script>
+
+</body>
+</html>
